@@ -1,0 +1,60 @@
+/* ===== Reset & Global ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f4f8;
+  color: #333;
+}
+
+/* ===== Hero / Header ===== */
+.hero {
+  background: linear-gradient(135deg, #1a234e, #2d4a8a);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+.foto-profil {
+  width: 150px; height: 150px;
+  border-radius: 50%;
+  border: 4px solid #ff8c00;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+.hero h1 { font-size: 2rem; margin-bottom: 8px; }
+.tagline  { color: #5b9bd5; font-size: 1.1rem; }
+
+
+/* ===== Section Umum ===== */
+section {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+h2 {
+  color: #1a234e;
+  border-left: 4px solid #ff8c00;
+  padding-left: 12px;
+  margin-bottom: 16px;
+}
+
+/* ===== Badge Skill ===== */
+.skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.badge {
+  background: #2d4a8a;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 0.9rem;
+}
